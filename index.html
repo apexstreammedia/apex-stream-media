@@ -1616,6 +1616,29 @@
 #apexInquiry .iq-status{font-size:.82rem;color:var(--muted);min-height:1.2em;overflow-wrap:anywhere}
 @media(max-width:480px){#apexInquiry .iq-row,#apexInquiry .iq-actions{grid-template-columns:1fr}}
 </style>
+<style id="apex-phase7-style">
+#about,#contact,#content-transparency{scroll-margin-top:100px}
+#about.vision{padding:clamp(60px,8vw,106px) 0;background:radial-gradient(ellipse at 90% 5%,#39231066,transparent 50%),linear-gradient(125deg,#0c0a0e,#141019 70%,#120e0b)}
+#about .ap7-intro{display:grid;grid-template-columns:1.18fr .82fr;gap:clamp(24px,5vw,66px);align-items:center}
+#about .ap7-intro p{color:var(--muted);max-width:670px;margin:15px 0;line-height:1.75}
+#about .ap7-manifesto{padding:clamp(24px,4vw,42px);border:1px solid #715024;border-radius:14px;background:linear-gradient(135deg,#21170e,#15101b);box-shadow:0 12px 50px #0005}
+.ap7-manifesto .section-kicker{margin-bottom:14px}.ap7-manifesto strong{display:block;font-size:clamp(1.7rem,3.6vw,3rem);line-height:1.14;text-transform:uppercase;letter-spacing:.03em;color:#f6eee5}.ap7-manifesto strong span{display:block;color:var(--gold)}
+#about .ap7-team{margin-top:40px;padding-top:24px;border-top:1px solid #473525;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px}
+#about .ap7-team h3,#contact .ap7-panel h3{font-size:1.15rem;margin-bottom:5px}#about .ap7-team p{color:var(--muted);font-size:.92rem;max-width:720px}
+#about .ap7-transparency{margin-top:38px;padding:clamp(20px,3.5vw,34px);background:#100e15;border:1px solid #403345;border-radius:14px}
+.ap7-transparency h3{font-size:clamp(1.35rem,2.5vw,1.9rem);margin-bottom:8px}.ap7-transparency>p{color:var(--muted);max-width:800px;font-size:.95rem}
+.ap7-principles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:23px}.ap7-principles article{border-top:1px solid #87602b;padding-top:14px;min-width:0}.ap7-principles h4{color:#f3d49e;font-size:1rem;margin-bottom:6px}.ap7-principles p{color:var(--muted);font-size:.88rem;line-height:1.65}
+#contact.contact{padding:clamp(55px,7vw,94px) 0;background:radial-gradient(ellipse at 12% 40%,#38240e55,transparent 55%),#0b090e;text-align:left}
+#contact .ap7-contact-head>p{color:var(--muted);max-width:760px;margin:12px 0 28px}
+#contact .ap7-contact-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}
+#contact .ap7-panel{padding:clamp(20px,3.5vw,34px);background:#151117;border:1px solid #4c3b2b;border-radius:14px;min-width:0}
+#contact .ap7-panel p{color:var(--muted);font-size:.94rem;margin:8px 0 20px;max-width:none}
+#contact .ap7-actions{display:flex;gap:12px;flex-wrap:wrap}#contact .ap7-panel .btn{white-space:normal;text-align:center;max-width:100%;height:auto;padding:10px 16px}
+#contact .ap7-email{display:inline-block;color:var(--gold);font-weight:bold;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:4px}#contact .ap7-contact-note{font-size:.82rem;margin:20px 0 0;color:var(--muted);max-width:850px}
+footer .ap7-footer-note{color:var(--muted);font-size:.82rem;margin:12px 0;max-width:330px}footer .footer-links a{overflow-wrap:anywhere}footer .footer-links a:focus-visible,#about a:focus-visible,#contact a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+@media(max-width:800px){#about .ap7-intro,#contact .ap7-contact-grid{grid-template-columns:1fr}.ap7-principles{grid-template-columns:1fr;gap:16px}}
+@media(max-width:480px){#contact .ap7-actions .btn,#about .ap7-team .btn{width:100%}#about .ap7-team{align-items:stretch}}
+</style>
 </head>
 
 
@@ -2108,81 +2131,36 @@
      ABOUT / VISION
 ========================== -->
 
-<section
-  class="vision"
-  id="about"
->
-
-  <div class="container vision-grid">
-
-
-    <div class="vision-copy">
-
-
-      <div class="section-kicker">
-
-        More Than Content
-
+<section class="vision" id="about">
+  <div class="container">
+    <div class="ap7-intro">
+      <div>
+        <div class="section-kicker">The studio behind the stories</div>
+        <h2 class="section-title">A <span>Creative Vision</span></h2>
+        <p>Apex Stream Media is an independent creative brand exploring the possibilities of AI-assisted visual storytelling. We bring ideas to life through digital characters, cinematic imagery, short-form video and creative concepts for social media.</p>
+        <p>Our mission is to combine imagination, visual consistency and technology to make distinctive content. From everyday lifestyle stories to bold cinematic worlds, every project begins with a creative idea and a clear direction.</p>
+        <a class="btn" href="#portfolio">Explore our work <span class="arrow" aria-hidden="true">→</span></a>
       </div>
-
-
-      <h2 class="section-title">
-
-        A
-
-        <span>
-          Creative Vision
-        </span>
-
-      </h2>
-
-
-      <p>
-
-        Apex Stream Media creates AI characters,
-        digital imagery, short-form video,
-        and next-generation media.
-
-        We combine creativity and technology
-        to bring bold ideas to life.
-
-      </p>
-
-
-      <a
-        href="#contact"
-        class="btn"
-      >
-
-        Learn More
-
-        <span class="arrow">
-          →
-        </span>
-
-      </a>
-
+      <div class="ap7-manifesto">
+        <div class="section-kicker">The Apex mindset</div>
+        <strong>Higher ideas.<span>Bolder stories.</span>Brighter possibilities.</strong>
+      </div>
     </div>
-
-
-
-    <div class="vision-words">
-
-      <strong>
-        Higher Ideas
-      </strong>
-
-      Bolder Stories
-
-      <br>
-
-      Brighter Possibilities
-
+    <div class="ap7-team">
+      <div><h3>Six personalities. One creative universe.</h3><p>Chloe, Jules Maren, Cassie, Sandy, The Apex Man and Nyx each represent a distinct creative style. Meet our digital personalities and explore their individual visual worlds.</p></div>
+      <a class="btn" href="#models">Meet our models <span class="arrow" aria-hidden="true">→</span></a>
     </div>
-
-
+    <div class="ap7-transparency" id="content-transparency">
+      <div class="section-kicker">Creative integrity</div>
+      <h3>AI content &amp; transparency</h3>
+      <p>We believe the audience should know when creative work uses artificial intelligence. Our digital personalities and cinematic scenes are AI-assisted creative representations, not evidence that a real-world event took place.</p>
+      <div class="ap7-principles">
+        <article><h4>AI-assisted storytelling</h4><p>We use creative direction and AI tools to develop visual concepts, characters and scenes. Images may portray fictional settings or scenarios.</p></article>
+        <article><h4>Content Credentials</h4><p>Where available, Content Credentials can provide additional information about an image’s creation and provenance. Metadata may not survive every export, resize or platform upload.</p></article>
+        <article><h4>Responsible collaboration</h4><p>For custom projects, we discuss intended use, permissions, scope and disclosure requirements before confirming deliverables.</p></article>
+      </div>
+    </div>
   </div>
-
 </section>
 
 
@@ -2191,56 +2169,15 @@
      CONTACT
 ========================== -->
 
-<section
-  class="contact"
-  id="contact"
->
-
-  <div class="container">
-
-
-    <div class="section-kicker">
-
-      Apex Stream Media
-
-    </div>
-
-
-    <h2 class="section-title">
-
-  Connect With
-
-  <span>
-    Apex
-  </span>
-
-</h2>
-
-
-    <p>
-
-  Apex Stream Media is continuing to build its online presence.
-  Social channels and project contact options will be added
-  as they become available.
-
-</p>
-
-
-    <a
-  href="#portfolio"
-  class="btn btn-gold"
->
-
-  View Our Work
-
-  <span class="arrow">
-    →
-  </span>
-
-</a>
-
+<section class="contact" id="contact">
+ <div class="container">
+  <div class="ap7-contact-head"><div class="section-kicker">Let's create together</div><h2 class="section-title">Connect With <span>Apex</span></h2><p>Have a project in mind, a product to showcase, or an idea for a collaboration? Tell us what you want to create and we can discuss the right approach.</p></div>
+  <div class="ap7-contact-grid">
+   <article class="ap7-panel"><div class="section-kicker">Projects &amp; partnerships</div><h3>Start a conversation</h3><p>Share your concept, intended use, preferred timeline and budget if you have one. For brands and creators, tell us what kind of collaboration you're considering.</p><div class="ap7-actions"><a class="btn btn-gold" href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20Custom%20creative%20project%20inquiry" data-apex-inquiry="Custom creative project">Start a project <span class="arrow" aria-hidden="true">→</span></a><a class="btn" href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20Creative%20partnership%20inquiry" data-apex-inquiry="Creative partnership">Discuss a partnership <span class="arrow" aria-hidden="true">→</span></a></div></article>
+   <article class="ap7-panel"><div class="section-kicker">Direct contact</div><h3>Email Apex Stream Media</h3><p>For general questions, use the address below or open a draft in Gmail.</p><a class="ap7-email" href="mailto:apexstreammedia@gmail.com">apexstreammedia@gmail.com</a><div class="ap7-actions" style="margin-top:20px"><a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=apexstreammedia%40gmail.com&amp;su=Apex%20Stream%20Media%20%7C%20General%20inquiry" target="_blank" rel="noopener noreferrer">Open Gmail <span class="arrow" aria-hidden="true">↗</span></a></div></article>
   </div>
-
+  <p class="ap7-contact-note">Project forms prepare an email draft for you to review and send. Quotes, availability and deliverables are confirmed individually. Please avoid including passwords, payment details or other sensitive information in your inquiry.</p>
+ </div>
 </section>
 
 
@@ -2369,6 +2306,8 @@
           <a href="#about">
             About
           </a>
+          <a href="#contact">Contact</a>
+          <a href="#content-transparency">AI content &amp; transparency</a>
 
         </div>
 
@@ -2382,9 +2321,10 @@
 
         <div class="footer-title">
 
-          Follow Apex
+          Work with Apex
 
         </div>
+        <div class="footer-links"><a href="#contact">Project inquiries</a><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=apexstreammedia%40gmail.com&amp;su=Apex%20Stream%20Media%20%7C%20General%20inquiry" target="_blank" rel="noopener noreferrer">Email via Gmail ↗</a><a href="mailto:apexstreammedia@gmail.com">apexstreammedia@gmail.com</a><a href="#home">Back to top ↑</a></div><p class="ap7-footer-note">AI-assisted creative media &amp; digital personalities.</p>
 
 
        
