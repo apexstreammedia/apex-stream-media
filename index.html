@@ -1598,6 +1598,24 @@
 
   </style>
 
+<style id="apex-inquiry-style">
+#apexInquiry{position:fixed;inset:0;margin:auto;width:min(600px,calc(100% - 28px));max-height:calc(100dvh - 28px);overflow:auto;color:var(--text);background:#151117;border:1px solid rgba(243,161,26,.65);border-radius:16px;padding:clamp(18px,4vw,32px);box-shadow:0 24px 90px #000b;z-index:2000}
+#apexInquiry::backdrop{background:rgba(3,2,6,.82);backdrop-filter:blur(6px)}
+#apexInquiry .iq-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+#apexInquiry h2{font-size:clamp(1.5rem,5vw,2rem);line-height:1.2;margin:8px 0;color:var(--text)}
+#apexInquiry .iq-close{font:inherit;font-size:1.5rem;line-height:1;color:var(--text);background:transparent;border:1px solid #5a4740;border-radius:8px;padding:8px 12px;cursor:pointer}
+#apexInquiry .iq-note{font-size:.88rem;color:var(--muted);margin:8px 0 16px}
+#apexInquiry form{display:grid;gap:12px}
+#apexInquiry label{display:grid;gap:5px;font-size:.84rem;font-weight:bold;color:#f3eee8}
+#apexInquiry input,#apexInquiry textarea,#apexInquiry select{width:100%;min-width:0;background:#09080d;color:#f3eee8;border:1px solid #514654;border-radius:7px;font:inherit;font-weight:normal;padding:10px 12px;color-scheme:dark}
+#apexInquiry textarea{min-height:95px;resize:vertical}
+#apexInquiry .iq-row,#apexInquiry .iq-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#apexInquiry .iq-actions .btn{white-space:normal;text-align:center;cursor:pointer;padding:10px 12px;font-size:.73rem}
+#apexInquiry :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#apexInquiry .iq-copy{font:inherit;color:var(--gold);background:none;border:0;text-decoration:underline;cursor:pointer;justify-self:start;padding:4px 0}
+#apexInquiry .iq-status{font-size:.82rem;color:var(--muted);min-height:1.2em;overflow-wrap:anywhere}
+@media(max-width:480px){#apexInquiry .iq-row,#apexInquiry .iq-actions{grid-template-columns:1fr}}
+</style>
 </head>
 
 
@@ -1897,42 +1915,42 @@
         <h3>Custom AI Photography</h3>
         <p>Cinematic images tailored to your concept, from editorial portraits to lifestyle and themed visuals.</p>
         <div class="apex-service-scope">Portraits · campaign concepts · custom imagery</div>
-        <a class="btn apex-service-btn" href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20Custom%20AI%20Photography%20inquiry&amp;body=Hello%20Apex%20Stream%20Media%2C%0A%0AI%20am%20interested%20in%20Custom%20AI%20Photography.%0A%0AName%20/%20business%3A%0AProject%20idea%3A%0AIntended%20use%20/%20platform%3A%0APreferred%20deadline%3A%0ABudget%20range%20%28optional%29%3A%0A%0AThank%20you%21" aria-label="Request a quote for Custom AI Photography">Request a quote <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn apex-service-btn" href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20Custom%20AI%20Photography%20inquiry&amp;body=Hello%20Apex%20Stream%20Media%2C%0A%0AI%20am%20interested%20in%20Custom%20AI%20Photography.%0A%0AName%20/%20business%3A%0AProject%20idea%3A%0AIntended%20use%20/%20platform%3A%0APreferred%20deadline%3A%0ABudget%20range%20%28optional%29%3A%0A%0AThank%20you%21" data-apex-inquiry="Custom AI Photography" aria-label="Request a quote for Custom AI Photography">Request a quote <span class="arrow" aria-hidden="true">→</span></a>
       </article>
       <article class="service-card">
         <div class="apex-service-top"><span class="apex-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></span><span class="apex-service-num">02</span></div>
         <h3>AI Video Production</h3>
         <p>Discuss short-form AI-assisted motion content for social platforms, visual stories and creative campaigns.</p>
         <div class="apex-service-scope">Short-form clips · motion concepts · promos</div>
-        <a class="btn apex-service-btn" href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20AI%20Video%20Production%20inquiry&amp;body=Hello%20Apex%20Stream%20Media%2C%0A%0AI%20am%20interested%20in%20AI%20Video%20Production.%0A%0AName%20/%20business%3A%0AProject%20idea%3A%0AIntended%20use%20/%20platform%3A%0APreferred%20deadline%3A%0ABudget%20range%20%28optional%29%3A%0A%0AThank%20you%21" aria-label="Request a quote for AI Video Production">Request a quote <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn apex-service-btn" href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20AI%20Video%20Production%20inquiry&amp;body=Hello%20Apex%20Stream%20Media%2C%0A%0AI%20am%20interested%20in%20AI%20Video%20Production.%0A%0AName%20/%20business%3A%0AProject%20idea%3A%0AIntended%20use%20/%20platform%3A%0APreferred%20deadline%3A%0ABudget%20range%20%28optional%29%3A%0A%0AThank%20you%21" data-apex-inquiry="AI Video Production" aria-label="Request a quote for AI Video Production">Request a quote <span class="arrow" aria-hidden="true">→</span></a>
       </article>
       <article class="service-card">
         <div class="apex-service-top"><span class="apex-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2M2 4V2h4m12 0h4v2"/></svg></span><span class="apex-service-num">03</span></div>
         <h3>Digital Character Creation</h3>
         <p>Develop a recognizable virtual personality with a coherent visual identity and creative direction.</p>
         <div class="apex-service-scope">Character concepts · reference imagery · visual style</div>
-        <a class="btn apex-service-btn" href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20Digital%20Character%20Creation%20inquiry&amp;body=Hello%20Apex%20Stream%20Media%2C%0A%0AI%20am%20interested%20in%20Digital%20Character%20Creation.%0A%0AName%20/%20business%3A%0AProject%20idea%3A%0AIntended%20use%20/%20platform%3A%0APreferred%20deadline%3A%0ABudget%20range%20%28optional%29%3A%0A%0AThank%20you%21" aria-label="Request a quote for Digital Character Creation">Request a quote <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn apex-service-btn" href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20Digital%20Character%20Creation%20inquiry&amp;body=Hello%20Apex%20Stream%20Media%2C%0A%0AI%20am%20interested%20in%20Digital%20Character%20Creation.%0A%0AName%20/%20business%3A%0AProject%20idea%3A%0AIntended%20use%20/%20platform%3A%0APreferred%20deadline%3A%0ABudget%20range%20%28optional%29%3A%0A%0AThank%20you%21" data-apex-inquiry="Digital Character Creation" aria-label="Request a quote for Digital Character Creation">Request a quote <span class="arrow" aria-hidden="true">→</span></a>
       </article>
       <article class="service-card">
         <div class="apex-service-top"><span class="apex-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="14" rx="3"/><path d="m7 17-2 4 6-4M7 8h10M7 12h6"/></svg></span><span class="apex-service-num">04</span></div>
         <h3>Social Media Content</h3>
         <p>Plan cohesive visual content for your social channels, with imagery and caption concepts aligned to your brand.</p>
         <div class="apex-service-scope">Content concepts · image sets · captions</div>
-        <a class="btn apex-service-btn" href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20Social%20Media%20Content%20inquiry&amp;body=Hello%20Apex%20Stream%20Media%2C%0A%0AI%20am%20interested%20in%20Social%20Media%20Content.%0A%0AName%20/%20business%3A%0AProject%20idea%3A%0AIntended%20use%20/%20platform%3A%0APreferred%20deadline%3A%0ABudget%20range%20%28optional%29%3A%0A%0AThank%20you%21" aria-label="Request a quote for Social Media Content">Request a quote <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn apex-service-btn" href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20Social%20Media%20Content%20inquiry&amp;body=Hello%20Apex%20Stream%20Media%2C%0A%0AI%20am%20interested%20in%20Social%20Media%20Content.%0A%0AName%20/%20business%3A%0AProject%20idea%3A%0AIntended%20use%20/%20platform%3A%0APreferred%20deadline%3A%0ABudget%20range%20%28optional%29%3A%0A%0AThank%20you%21" data-apex-inquiry="Social Media Content" aria-label="Request a quote for Social Media Content">Request a quote <span class="arrow" aria-hidden="true">→</span></a>
       </article>
       <article class="service-card">
         <div class="apex-service-top"><span class="apex-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg></span><span class="apex-service-num">05</span></div>
         <h3>Brand &amp; Promotional Imagery</h3>
         <p>Create visual concepts that communicate your brand through polished, cinematic creative assets.</p>
         <div class="apex-service-scope">Brand visuals · promotional concepts · campaign art</div>
-        <a class="btn apex-service-btn" href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20Brand%20%26%20Promotional%20Imagery%20inquiry&amp;body=Hello%20Apex%20Stream%20Media%2C%0A%0AI%20am%20interested%20in%20Brand%20%26%20Promotional%20Imagery.%0A%0AName%20/%20business%3A%0AProject%20idea%3A%0AIntended%20use%20/%20platform%3A%0APreferred%20deadline%3A%0ABudget%20range%20%28optional%29%3A%0A%0AThank%20you%21" aria-label="Request a quote for Brand &amp; Promotional Imagery">Request a quote <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn apex-service-btn" href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20Brand%20%26%20Promotional%20Imagery%20inquiry&amp;body=Hello%20Apex%20Stream%20Media%2C%0A%0AI%20am%20interested%20in%20Brand%20%26%20Promotional%20Imagery.%0A%0AName%20/%20business%3A%0AProject%20idea%3A%0AIntended%20use%20/%20platform%3A%0APreferred%20deadline%3A%0ABudget%20range%20%28optional%29%3A%0A%0AThank%20you%21" data-apex-inquiry="Brand &amp; Promotional Imagery" aria-label="Request a quote for Brand &amp; Promotional Imagery">Request a quote <span class="arrow" aria-hidden="true">→</span></a>
       </article>
       <article class="service-card">
         <div class="apex-service-top"><span class="apex-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h14l2 14H3zM8 7V5a4 4 0 0 1 8 0v2"/><path d="M9 13h6"/></svg></span><span class="apex-service-num">06</span></div>
         <h3>Product Showcases</h3>
         <p>Explore AI-assisted product and lifestyle concepts for brands and creative collaborations.</p>
         <div class="apex-service-scope">Lifestyle concepts · product storytelling · collaborations</div>
-        <a class="btn apex-service-btn" href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20Product%20Showcases%20inquiry&amp;body=Hello%20Apex%20Stream%20Media%2C%0A%0AI%20am%20interested%20in%20Product%20Showcases.%0A%0AName%20/%20business%3A%0AProject%20idea%3A%0AIntended%20use%20/%20platform%3A%0APreferred%20deadline%3A%0ABudget%20range%20%28optional%29%3A%0A%0AThank%20you%21" aria-label="Request a quote for Product Showcases">Request a quote <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn apex-service-btn" href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20Product%20Showcases%20inquiry&amp;body=Hello%20Apex%20Stream%20Media%2C%0A%0AI%20am%20interested%20in%20Product%20Showcases.%0A%0AName%20/%20business%3A%0AProject%20idea%3A%0AIntended%20use%20/%20platform%3A%0APreferred%20deadline%3A%0ABudget%20range%20%28optional%29%3A%0A%0AThank%20you%21" data-apex-inquiry="Product Showcases" aria-label="Request a quote for Product Showcases">Request a quote <span class="arrow" aria-hidden="true">→</span></a>
       </article>
     </div>
     <div class="apex-service-partner">
@@ -1942,17 +1960,17 @@
         <p>Interested in product features, branded visuals or affiliate collaborations? Let's discuss a project that fits your brand and our creative style.</p>
         <p class="apex-service-note">Curated product links are not available yet. Any future affiliate links will be identified when published.</p>
       </div>
-      <a class="btn" href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20Creative%20partnership%20inquiry&amp;body=Hello%20Apex%20Stream%20Media%2C%0A%0AI%20am%20interested%20in%20Creative%20partnership.%0A%0AName%20/%20business%3A%0AProject%20idea%3A%0AIntended%20use%20/%20platform%3A%0APreferred%20deadline%3A%0ABudget%20range%20%28optional%29%3A%0A%0AThank%20you%21">Discuss a partnership <span class="arrow" aria-hidden="true">→</span></a>
+      <a class="btn" href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20Creative%20partnership%20inquiry&amp;body=Hello%20Apex%20Stream%20Media%2C%0A%0AI%20am%20interested%20in%20Creative%20partnership.%0A%0AName%20/%20business%3A%0AProject%20idea%3A%0AIntended%20use%20/%20platform%3A%0APreferred%20deadline%3A%0ABudget%20range%20%28optional%29%3A%0A%0AThank%20you%21" data-apex-inquiry="Creative partnership">Discuss a partnership <span class="arrow" aria-hidden="true">→</span></a>
     </div>
     <div class="apex-service-cta">
       <div class="apex-service-cta-copy">
         <div class="section-kicker">Your vision. Our creativity.</div>
         <h3>Let's create something <span>together.</span></h3>
         <p>Start with a brief idea, intended use and your preferred timeline. Projects are quoted individually; deliverables and availability are confirmed before work begins.</p>
-        <p class="apex-service-note">Inquiry buttons open your email app with a draft. You can also email <a class="apex-service-email" href="mailto:apexstreammedia@gmail.com">apexstreammedia@gmail.com</a> directly.</p>
+        <p class="apex-service-note">Inquiry buttons open a project request form. Choose Gmail or your email app to send your request. You can also email <a class="apex-service-email" href="mailto:apexstreammedia@gmail.com">apexstreammedia@gmail.com</a> directly.</p>
       </div>
       <div class="apex-service-actions">
-        <a href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20Custom%20creative%20project%20inquiry&amp;body=Hello%20Apex%20Stream%20Media%2C%0A%0AI%20am%20interested%20in%20Custom%20creative%20project.%0A%0AName%20/%20business%3A%0AProject%20idea%3A%0AIntended%20use%20/%20platform%3A%0APreferred%20deadline%3A%0ABudget%20range%20%28optional%29%3A%0A%0AThank%20you%21" class="btn btn-gold">Start a project <span class="arrow" aria-hidden="true">→</span></a>
+        <a href="mailto:apexstreammedia@gmail.com?subject=Apex%20Stream%20Media%20%7C%20Custom%20creative%20project%20inquiry&amp;body=Hello%20Apex%20Stream%20Media%2C%0A%0AI%20am%20interested%20in%20Custom%20creative%20project.%0A%0AName%20/%20business%3A%0AProject%20idea%3A%0AIntended%20use%20/%20platform%3A%0APreferred%20deadline%3A%0ABudget%20range%20%28optional%29%3A%0A%0AThank%20you%21" data-apex-inquiry="Custom creative project" class="btn btn-gold">Start a project <span class="arrow" aria-hidden="true">→</span></a>
         <a href="#portfolio" class="btn">Explore our work <span class="arrow" aria-hidden="true">→</span></a>
       </div>
     </div>
@@ -2506,6 +2524,38 @@
   window.matchMedia('(max-width: 980px)').addEventListener('change', function () {
     setMenu(false);
   });
+})();
+</script>
+<dialog id="apexInquiry" aria-labelledby="iqTitle">
+<div class="iq-head"><div><div class="section-kicker">Apex Stream Media</div><h2 id="iqTitle">Request a quote</h2></div><button type="button" class="iq-close" id="iqClose" aria-label="Close inquiry">×</button></div>
+<p class="iq-note">Tell us about your project. Nothing is sent until you send the draft from your email account.</p>
+<form id="iqForm">
+<label>Service<select id="iqService" name="service"><option>Custom AI Photography</option><option>AI Video Production</option><option>Digital Character Creation</option><option>Social Media Content</option><option>Brand &amp; Promotional Imagery</option><option>Product Showcases</option><option>Creative partnership</option><option>Custom creative project</option></select></label>
+<div class="iq-row"><label>Name or business <input name="name" autocomplete="name" maxlength="120" required></label><label>Reply email <input name="email" type="email" autocomplete="email" maxlength="180" required></label></div>
+<label>Project idea <textarea name="idea" maxlength="1200" required placeholder="What would you like us to create?"></textarea></label>
+<label>Intended use (optional) <input name="use" maxlength="150" placeholder="Social media, business, personal…"></label>
+<div class="iq-row"><label>Preferred timeline (optional)<input name="timeline" maxlength="100"></label><label>Budget range (optional)<input name="budget" maxlength="100"></label></div>
+<div class="iq-actions"><button type="submit" class="btn btn-gold" value="gmail">Open Gmail draft ↗</button><button type="submit" class="btn" value="email">Open email app</button></div>
+<button class="iq-copy" id="iqCopy" type="button">Copy inquiry for any email service</button>
+<p class="iq-status" id="iqStatus" role="status" aria-live="polite"></p>
+</form><p class="iq-note">Send to <strong>apexstreammedia@gmail.com</strong>. Quote and availability are confirmed individually.</p>
+</dialog>
+<script id="apex-inquiry-script">
+(function(){
+const dialog=document.getElementById('apexInquiry'),form=document.getElementById('iqForm'),status=document.getElementById('iqStatus');
+let opener;
+document.querySelectorAll('[data-apex-inquiry]').forEach(link=>link.addEventListener('click',function(event){
+ if(typeof dialog.showModal!=='function')return;
+ event.preventDefault();opener=link;form.elements.service.value=link.dataset.apexInquiry;status.textContent='';dialog.showModal();
+}));
+document.getElementById('iqClose').addEventListener('click',()=>dialog.close());
+dialog.addEventListener('close',()=>{if(opener)opener.focus();});
+function draft(){const v=new FormData(form);return {subject:'Apex Stream Media | '+v.get('service')+' inquiry',body:['Hello Apex Stream Media,','','Service: '+v.get('service'),'Name / business: '+v.get('name'),'Reply email: '+v.get('email'),'','Project idea: '+v.get('idea'),'Intended use: '+(v.get('use')||'Not specified'),'Preferred timeline: '+(v.get('timeline')||'Not specified'),'Budget range: '+(v.get('budget')||'Not specified'),'','Thank you!'].join('\n')};}
+form.addEventListener('submit',function(event){event.preventDefault();const d=draft(),to='apexstreammedia@gmail.com';
+ if(event.submitter&&event.submitter.value==='email'){location.href='mailto:'+to+'?subject='+encodeURIComponent(d.subject)+'&body='+encodeURIComponent(d.body);status.textContent='Check your email app. If nothing opens, use Gmail or copy the inquiry.';}
+ else{const url='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(to)+'&su='+encodeURIComponent(d.subject)+'&body='+encodeURIComponent(d.body);window.open(url,'_blank','noopener,noreferrer');status.textContent='Open the Gmail tab, sign in if needed, then review and send. Nothing has been sent automatically.';}
+});
+document.getElementById('iqCopy').addEventListener('click',async function(){if(!form.reportValidity())return;const d=draft(),text='To: apexstreammedia@gmail.com\nSubject: '+d.subject+'\n\n'+d.body;try{await navigator.clipboard.writeText(text);status.textContent='Inquiry copied. Paste it into your preferred email service.';}catch(e){const t=document.createElement('textarea');t.value=text;t.setAttribute('aria-label','Copy this inquiry manually');status.replaceChildren(t);t.focus();t.select();}});
 })();
 </script>
 </body>
